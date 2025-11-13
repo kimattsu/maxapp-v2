@@ -1,0 +1,254 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --theme-background: #0b0c20;
+  --theme-section-background: #181a2a;
+  --theme-text-primary: #ffffff;
+  --theme-text-secondary: #c3c7db;
+  --theme-accent: #8241f9;
+  --theme-button-primary: #8241f9;
+  --theme-button-hover: #5e32d3;
+  --theme-button-text: #ffffff;
+  --theme-link: #2ba6ff;
+  --theme-border: #23243a;
+  --theme-icon-active: #a884fa;
+  --theme-icon-inactive: #8241f9;
+  --theme-gradient-main: linear-gradient(90deg, #8241f9 0%, #5e32d3 100%);
+}
+
+.theme-bg {
+  background-color: var(--theme-background);
+}
+
+.theme-section-bg {
+  background-color: var(--theme-section-background);
+}
+
+.theme-text-primary {
+  color: var(--theme-text-primary);
+}
+
+.theme-text-secondary {
+  color: var(--theme-text-secondary);
+}
+
+.theme-accent {
+  color: var(--theme-accent);
+}
+
+.theme-accent-bg {
+  background-color: var(--theme-accent);
+}
+
+.theme-button {
+  background-color: var(--theme-button-primary);
+  color: var(--theme-button-text);
+  transition: background-color 0.3s ease;
+}
+
+.theme-button:hover {
+  background-color: var(--theme-button-hover);
+}
+
+.theme-link {
+  color: var(--theme-link);
+}
+
+.theme-card {
+  background-color: var(--theme-section-background);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.theme-gradient-accent {
+  background: linear-gradient(135deg, var(--theme-accent) 0%, var(--theme-button-hover) 100%);
+}
+
+/* Custom glassmorphism effect */
+.glass-card {
+  background: rgba(16, 18, 45, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(130, 65, 249, 0.2);
+}
+
+/* Button glow effect */
+.btn-glow {
+  box-shadow: 0 4px 20px rgba(130, 65, 249, 0.3);
+}
+
+.btn-glow:hover {
+  box-shadow: 0 6px 30px rgba(130, 65, 249, 0.5);
+}
+
+.wysiwyg-editor {
+  cursor: text;
+}
+
+/* Responsive utilities */
+@media (max-width: 640px) {
+  .text-responsive-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  
+  .text-responsive-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  .text-responsive-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  
+  .text-responsive-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .text-responsive-sm {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  
+  .text-responsive-base {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  
+  .text-responsive-lg {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+  
+  .text-responsive-xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .text-responsive-sm {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  
+  .text-responsive-base {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+  
+  .text-responsive-lg {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  
+  .text-responsive-xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
+/* Touch-friendly buttons */
+@media (max-width: 768px) {
+  .touch-friendly {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  .touch-friendly-sm {
+    min-height: 40px;
+    min-width: 40px;
+  }
+  
+  .touch-friendly-lg {
+    min-height: 48px;
+    min-width: 48px;
+  }
+}
+
+/* Improved mobile scrolling */
+@media (max-width: 768px) {
+  .mobile-scroll {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Mobile-first spacing */
+@media (max-width: 640px) {
+  .mobile-padding {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .mobile-margin {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
+
+/* Improved form elements for mobile */
+@media (max-width: 768px) {
+  input, textarea, select {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+  }
+}
+
+/* Better mobile navigation */
+@media (max-width: 768px) {
+  .mobile-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: rgba(11, 12, 32, 0.95);
+    backdrop-filter: blur(12px);
+  }
+}
+
+/* Responsive grid improvements */
+@media (max-width: 640px) {
+  .grid-responsive {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .grid-responsive {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .grid-responsive {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* Gradiente base (igual o do logo) */
+.text-gradient {
+  background: linear-gradient(135deg, #6a1bea 0%, #d01eff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

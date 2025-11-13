@@ -1,0 +1,29 @@
+{
+  "name": "MaxApp - Gerador de Apps",
+  "short_name": "MaxApp",
+  "description": "Crie e gerencie seus aplicativos mobile com MaxApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c20",
+  "theme_color": "#8241f9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "business", "utilities"],
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
